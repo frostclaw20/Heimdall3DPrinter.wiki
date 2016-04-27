@@ -15,3 +15,6 @@ You can go to the "Code" tab and then click on "Download Zip" to download all th
 ### Contacting us
 You can contact me directly by emailing me at:
 angel.mercedes@gmail.com
+
+### More Information
+For updates, pictures, and other information visit my blog: http://angeldmercedes.weebly.com/blog/category/heimdall
