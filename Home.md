@@ -9,6 +9,9 @@ In order to build this 3D printer, you will need access to some tools, including
 
 All the CAD designs used for this machine will be always provided to you free of cost, the only condition is to respect the licensing and any meaningful changes that you do, which could be useful to other users to be submitted to the main repository. This will benefit us all as users. 
 
+### Getting Started 
+You can go to the "Code" tab and then click on "Download Zip" to download all the files on the repository. There you will find all the files necessary to start building your own Heimdall 3D printer.  
+
 ### Contacting us
 You can contact me directly by emailing me at:
 angel.mercedes@gmail.com
