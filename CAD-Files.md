@@ -1,1 +1,1 @@
-This is the page for the CAD files, still under construction.
+All the CAD files are provided in formats compatible with Parasolid, Rhino, and Solidworks. Feel free to change and modify any of the files. If you do any meaningful changes to the design, feel free to add them to the repo. 
