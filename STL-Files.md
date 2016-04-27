@@ -1,1 +1,3 @@
-This is the page for the STL files, still under construction.
+All the files needed to build the Heimdall 3D printer are in the STL Files folder. At the end of each of the STL files names there is a number, that number is the amount of the parts that you need to print. For example, the file "Heimdall XY Stepper Motor Brackets - 2.stl" shows that there needs to be 2 of these parts printed. 
+
+There are also some parts which have been taken from Thingiverse, these parts are usually under the Creative Commons license. The username of the creators are included in the file, for instance, "Endstop Holder Thingiverse:Caracol_affairs - 2.stl" was made by Caracol_affairs on Thingiverse. The reason that I use thingiverse parts is that, if there is a model that works well, there is no need to redesign it.
